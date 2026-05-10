@@ -1,8 +1,8 @@
-Project info can be found in [README](https://github.com/xayaank/SCRY/blob/main/README.md).
+Project info can be found in [README](https://github.com/xayaank/SecCRY/blob/main/README.md).
 
-A [changelog](https://github.com/xayaank/SCRY/tree/main/Changelogs) will be published with every new release.
+A changelog will be published in the release's description with every new release.
 
-All issues, bugs, and planned updates/enhancements are listed in the [issues](https://github.com/xayaank/SCRY/issues) tab, labeled for your convenience.
+All issues, bugs, and planned updates/enhancements are listed in the [issues](https://github.com/xayaank/SecCRY/issues) tab, labeled for your convenience.
 
 There are no planned release dates. I work on projects whenever I feel like it (and whenever I have time).
 
